@@ -152,8 +152,30 @@ header{background:#092c37;color:#fff6e7;border-bottom:1px solid #34535c}header .
 .star-hero{min-height:590px;overflow:hidden;isolation:isolate}.ocean-backdrop{z-index:0;object-position:center 46%}.star-hero:after{z-index:1;background:linear-gradient(90deg,rgba(3,29,40,.73),rgba(3,29,40,.42) 32%,rgba(3,29,40,.06) 62%,transparent 78%)}.star-copy{position:relative;z-index:2;padding:100px 48px 82px;max-width:1264px}.star-copy h2{font-size:clamp(48px,5.6vw,78px);font-weight:800;letter-spacing:-1px;line-height:1.2;margin:30px 0 26px}.star-copy p{font-size:17px;line-height:1.9;color:#edf7f6;max-width:440px}.star-copy .star-pills{display:none}.ocean-jump{margin-top:24px;min-width:180px;justify-content:space-between;padding:19px 27px;font-size:17px;box-shadow:none}.star-kicker{letter-spacing:4px;font-weight:650;font-size:11px}.star-hero .bubble{z-index:1;opacity:.45}.star-bottom{margin-top:14px}
 @media(min-width:1600px){.star-hero{min-height:650px}.star-copy{padding-top:125px}}
 @media(max-width:700px){.star-hero{min-height:680px}.star-copy{padding:45px 24px 330px}.star-copy h2{font-size:clamp(37px,8.6vw,54px);line-height:1.23;margin:24px 0 16px;max-width:100%}.star-copy p{font-size:14px;max-width:100%}.star-kicker{font-size:9px;letter-spacing:2px}.ocean-jump{font-size:14px;min-width:150px;padding:14px 21px;margin-top:16px}.ocean-backdrop{object-position:73% bottom}.star-hero:after{background:linear-gradient(180deg,#05222eee 0%,#05222eb0 34%,#05222e10 70%,transparent)}.star-copy{background:none}}
+
+/* 年度切換與投資心得筆記 */
+.year-switch{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.year-switch a{padding:6px 14px;border-radius:50px;border:1px solid #e6dbec;background:#fffcff;color:#9a83a6;font-size:13px;font-weight:700;text-decoration:none;white-space:nowrap}
+.year-switch a:hover{background:#ffe3f0}
+.year-switch a[aria-current=page]{background:#e7a0c5;border-color:#e7a0c5;color:#fff}
+.page-year{display:inline-block;font-size:.55em;vertical-align:middle;padding:3px 12px;border-radius:50px;background:#e7a0c5;color:#fff;letter-spacing:1px}
+.notes-bar{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:6px 0 12px}
+.notes-bar label{display:flex;flex-direction:column;gap:8px;min-width:160px}
+.notes-bar select{height:44px;box-sizing:border-box;padding:0 10px}
+.notes-status{font-size:13px;color:#9a8ca6}
+.notes-text{display:block;width:100%;box-sizing:border-box;min-height:280px;resize:vertical;padding:14px 16px;font:inherit;font-size:15px;line-height:1.75;background:#fffcff;border:1px solid #e6dbec;color:#60617c;border-radius:12px}
+.notes-text:focus{outline:3px solid #ffd0e680;border-color:#e7a0c5}
+.notes-foot{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:12px}
+.notes-count{font-size:13px;color:#9a8ca6;font-variant-numeric:tabular-nums}
+.notes-count.full{color:#d0507a;font-weight:700}
+.notes-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
+.notes-item{text-align:left;border:1px solid #e6dbec;background:#fffcff;border-radius:14px;padding:14px 16px;cursor:pointer;color:#60617c;font:inherit;box-shadow:none}
+.notes-item:hover,.notes-item.active{border-color:#e7a0c5;background:#fff5fa}
+.notes-item b{font-size:16px;color:#4d4f6e;margin-right:8px}.notes-item span{font-size:12px;color:#9a8ca6}
+.notes-item p{margin:8px 0 0;font-size:13px;line-height:1.6;color:#82738d;word-break:break-all}
+@media(max-width:600px){.year-switch{justify-content:flex-start}.notes-text{min-height:240px;font-size:14px}.notes-foot .actions{width:100%}.notes-foot .btn{flex:1}}
 </style></head><body>
-<header><div><div class="subtitle">PERSONAL INVESTMENT JOURNAL</div><h1>✦ 派大星的投資手帳</h1><div class="subtitle">交易紀錄・區間損益・交易勝率</div></div><div class="header-controls"><div class="mini">所有資料僅儲存在這台裝置的瀏覽器</div><button type="button" id="reloadPage" class="refresh-btn" aria-label="重新整理網頁">⟳ 重新整理</button></div></header><section class="star-hero" aria-label="派大星海底投資日誌"><img class="ocean-backdrop" src="assets/patrick-ocean-hero.webp?v=2" alt="" fetchpriority="high"><div class="hero-orbit" aria-hidden="true"></div><span class="bubble b1" aria-hidden="true"></span><span class="bubble b2" aria-hidden="true"></span><span class="bubble b3" aria-hidden="true"></span><div class="star-copy"><div class="star-kicker">YOUR INVESTMENT JOURNEY</div><h2>跟著派大星<br>潛入<em>投資之海</em></h2><p>一筆交易，一段累積。<br>在自己的節奏裡，收藏每一次成長。</p><a class="ocean-jump" href="#investmentJournal">開始記錄 <span aria-hidden="true">↓</span></a><div class="star-pills"><span>✦ 交易日誌</span><span>✦ 績效回顧</span><span>✦ 投資配置</span></div></div><div class="star-art"><svg viewBox="0 0 460 410" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="戴著皇冠、穿萊姆綠紫花短褲的派大星在海底開心收藏星星"><defs><linearGradient id="pink" x2=".8" y2="1"><stop stop-color="#ffc4d1"/><stop offset="1" stop-color="#ed91ad"/></linearGradient><linearGradient id="pants" y2="1" x2=".5"><stop stop-color="#e4ee9e"/><stop offset="1" stop-color="#b7ce78"/></linearGradient></defs>
+<header><div><div class="subtitle">PERSONAL INVESTMENT JOURNAL</div><h1>✦ 派大星的投資手帳</h1><div class="subtitle">交易紀錄・區間損益・交易勝率</div></div><div class="header-controls"><nav class="year-switch" aria-label="年度手帳"><a href="index.html" data-year-link="">2026 手帳</a><a href="2027.html" data-year-link="2027">2027 手帳</a></nav><div class="mini">所有資料僅儲存在這台裝置的瀏覽器</div><button type="button" id="reloadPage" class="refresh-btn" aria-label="重新整理網頁">⟳ 重新整理</button></div></header><section class="star-hero" aria-label="派大星海底投資日誌"><img class="ocean-backdrop" src="assets/patrick-ocean-hero.webp?v=2" alt="" fetchpriority="high"><div class="hero-orbit" aria-hidden="true"></div><span class="bubble b1" aria-hidden="true"></span><span class="bubble b2" aria-hidden="true"></span><span class="bubble b3" aria-hidden="true"></span><div class="star-copy"><div class="star-kicker">YOUR INVESTMENT JOURNEY</div><h2>跟著派大星<br>潛入<em>投資之海</em></h2><p>一筆交易，一段累積。<br>在自己的節奏裡，收藏每一次成長。</p><a class="ocean-jump" href="#investmentJournal">開始記錄 <span aria-hidden="true">↓</span></a><div class="star-pills"><span>✦ 交易日誌</span><span>✦ 績效回顧</span><span>✦ 投資配置</span></div></div><div class="star-art"><svg viewBox="0 0 460 410" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="戴著皇冠、穿萊姆綠紫花短褲的派大星在海底開心收藏星星"><defs><linearGradient id="pink" x2=".8" y2="1"><stop stop-color="#ffc4d1"/><stop offset="1" stop-color="#ed91ad"/></linearGradient><linearGradient id="pants" y2="1" x2=".5"><stop stop-color="#e4ee9e"/><stop offset="1" stop-color="#b7ce78"/></linearGradient></defs>
 <g opacity=".4" fill="none" stroke="#cfe3b7"><path d="M50 348q-34-57-12-100M35 295q-35-25-25-47M39 316q28-35 43-28M409 355q-4-40 25-70M422 322q-20-28-8-42"/><circle cx="80" cy="70" r="14"/><circle cx="393" cy="110" r="6"/></g>
 <ellipse cx="246" cy="370" rx="112" ry="13" fill="#153d35" opacity=".5"/>
 <g transform="rotate(-6 235 210)"><path d="M216 49Q232 14 250 54L283 141Q290 155 308 158L391 169Q427 174 398 198L329 245L349 337Q358 376 324 359L252 317Q240 309 228 319L161 362Q127 381 136 345L153 253L77 210Q43 191 82 180L171 158Q186 154 192 136Z" fill="url(#pink)" stroke="#db829e" stroke-width="2"/>
@@ -164,7 +186,7 @@ header{background:#092c37;color:#fff6e7;border-bottom:1px solid #34535c}header .
 <path d="M208 57l-8-30l22 13l12-28l12 26l23-17l-8 33Z" fill="#e6d382" stroke="#c9b368" stroke-width="2"/><circle cx="234" cy="41" r="4" fill="#b782b0"/>
 </g><g transform="translate(362 243) rotate(12)"><rect x="-20" y="-25" width="64" height="78" rx="12" fill="#fffae7" stroke="#e5dbb7"/><path d="M-5 30V15M8 30V2M21 30V-11" stroke="#70987c" stroke-width="7" stroke-linecap="round"/><path d="M-8-10l9-4l9-12" stroke="#c786a3" stroke-width="3" fill="none"/></g>
 <g fill="#e8e7a6"><path d="M112 90l5 15l16 3l-13 10l2 16l-13-9l-14 7l4-15l-11-12l16-1Z"/><path d="M353 64l4 10l11 1l-8 7l2 10l-9-5l-9 5l2-10l-8-7l11-1Z"/></g><g fill="#f2bbcf"><circle cx="349" cy="327" r="4"/><circle cx="106" cy="283" r="5"/><path d="M77 139v14m-7-7h14" stroke="#f2bbcf" stroke-width="2"/></g></svg></div><div class="star-stamp">A LITTLE WISER. A LITTLE BRIGHTER.</div></section><div class="star-bottom"><span>01 / YOUR PERSONAL OCEAN OF POSSIBILITIES</span><button type="button" class="motion-control" id="starMotion" aria-pressed="false">暫停漂浮動畫 ⏸</button></div>
-<nav id="investmentJournal" class="tab-nav" aria-label="功能分頁"><button type="button" class="tab-button active" id="tabTrades" aria-selected="true">交易損益</button><button type="button" class="tab-button" id="tabPortfolio" aria-selected="false">投資配置</button></nav>
+<nav id="investmentJournal" class="tab-nav" aria-label="功能分頁"><button type="button" class="tab-button active" id="tabTrades" aria-selected="true">交易損益</button><button type="button" class="tab-button" id="tabPortfolio" aria-selected="false">投資配置</button><button type="button" class="tab-button" id="tabNotes" aria-selected="false">投資心得筆記</button></nav>
 <main><div id="tradesPage" class="tab-page">
 
 <section class="panel"><h2 id="formTitle">新增交易紀錄</h2><form id="entryForm"><div class="form-grid">
@@ -188,17 +210,28 @@ header{background:#092c37;color:#fff6e7;border-bottom:1px solid #34535c}header .
 <section class="panel"><div class="topbar"><h2>股票投資配置明細</h2><div class="actions" style="margin:0"><button id="portfolioBackup" class="btn light" type="button">備份配置 JSON</button><button id="portfolioImport" class="btn light" type="button">匯入配置 JSON</button><input id="portfolioFile" type="file" accept=".json,application/json" hidden></div></div>
 <div class="table-wrap" style="margin-top:24px"><table class="portfolio-table"><thead><tr><th>股票代號或名稱</th><th>已投資金額</th><th>占已投資總額比例</th><th>操作</th></tr></thead><tbody id="portfolioRows"></tbody></table></div><div id="portfolioEmpty" class="empty">尚未新增投資配置。</div><p class="notice">整體目標達成率＝所有股票已投資金額加總 ÷ 自訂目標投資總金額 × 100%；個股配置占比＝該股票已投資金額 ÷ 所有股票已投資金額加總 × 100%。目標為 0 時顯示「—」。資料只儲存在目前瀏覽器，建議定期備份。</p>
 </section></div>
+<div id="notesPage" class="tab-page" hidden>
+<section class="panel notes-panel"><div class="topbar"><h2>年度投資心得筆記</h2><div class="actions" style="margin:0"><button class="btn light" type="button" id="notesExport">匯出全部筆記 TXT</button></div></div>
+<p class="hint">以年度為單位記錄投資心得，每個年度最多 5,000 個中英文字元（中文、英文、數字、標點、空白皆各算 1 字）。筆記只儲存在這台裝置的瀏覽器。</p>
+<div class="notes-bar"><label>筆記年度<select id="notesYear"></select></label><span id="notesStatus" class="notes-status" aria-live="polite"></span></div>
+<textarea id="notesText" class="notes-text" rows="14" placeholder="寫下這一年的投資心得：操作檢討、學到的事、下一步計畫……"></textarea>
+<div class="notes-foot"><span id="notesCount" class="notes-count">0 / 5,000 字</span><div class="actions" style="margin:0"><button class="btn light" type="button" id="notesClear">清除本年度筆記</button><button class="btn" type="button" id="notesSave">儲存筆記</button></div></div>
+</section>
+<section class="panel"><h2>已記錄的年度</h2><div id="notesList" class="notes-list"></div><p id="notesEmpty" class="hint">尚無任何年度筆記。</p></section>
+</div>
 </main>
+<script>var STOCK_PAGE_YEAR=document.documentElement.dataset.year||'',STOCK_KEY_SUFFIX=STOCK_PAGE_YEAR?'-'+STOCK_PAGE_YEAR:'';</script>
 <script>
 (()=>{'use strict';
-const KEY='stock-tracker-records-v1', $=id=>document.getElementById(id), fmt=n=>new Intl.NumberFormat('zh-TW',{style:'currency',currency:'TWD',maximumFractionDigits:0}).format(n);
-const TARGET_KEY='stock-tracker-annual-targets-v1';let annualTargets={};try{const v=JSON.parse(localStorage.getItem(TARGET_KEY)||'{}');if(v&&typeof v==='object'&&!Array.isArray(v))annualTargets=v}catch{}let records=[],editing=null;try{const stored=JSON.parse(localStorage.getItem(KEY)||'[]');records=Array.isArray(stored)?stored:[]}catch{alert('無法讀取已儲存紀錄，請檢查瀏覽器儲存空間。')}
+const KEY='stock-tracker-records-v1'+STOCK_KEY_SUFFIX, $=id=>document.getElementById(id), fmt=n=>new Intl.NumberFormat('zh-TW',{style:'currency',currency:'TWD',maximumFractionDigits:0}).format(n);
+const TARGET_KEY='stock-tracker-annual-targets-v1'+STOCK_KEY_SUFFIX;let annualTargets={};try{const v=JSON.parse(localStorage.getItem(TARGET_KEY)||'{}');if(v&&typeof v==='object'&&!Array.isArray(v))annualTargets=v}catch{}let records=[],editing=null;try{const stored=JSON.parse(localStorage.getItem(KEY)||'[]');records=Array.isArray(stored)?stored:[]}catch{alert('無法讀取已儲存紀錄，請檢查瀏覽器儲存空間。')}
 const today=()=>{const d=new Date(),local=new Date(d.getTime()-d.getTimezoneOffset()*60000);return local.toISOString().slice(0,10)};
-$('date').value=today();
+const pageToday=()=>{const t=today();if(!STOCK_PAGE_YEAR||t.slice(0,4)===STOCK_PAGE_YEAR)return t;return t.slice(0,4)<STOCK_PAGE_YEAR?STOCK_PAGE_YEAR+'-01-01':STOCK_PAGE_YEAR+'-12-31'};
+$('date').value=pageToday();
 function save(){try{localStorage.setItem(KEY,JSON.stringify(records));return true}catch{alert('儲存失敗：瀏覽器可能禁用了本機儲存，請先備份資料。');return false}}
 function isoDate(d){return [d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-')}
 function shiftMonths(dateStr,delta){const d=new Date(dateStr+'T12:00:00'),day=d.getDate();d.setDate(1);d.setMonth(d.getMonth()+delta);d.setDate(Math.min(day,new Date(d.getFullYear(),d.getMonth()+1,0).getDate()));return isoDate(d)}
-function defaultRange(){const current=today();$('end').value=current;$('start').value=current.slice(0,7)+'-01'}
+function defaultRange(){const current=today();if(STOCK_PAGE_YEAR&&current.slice(0,4)!==STOCK_PAGE_YEAR){$('start').value=STOCK_PAGE_YEAR+'-01-01';$('end').value=STOCK_PAGE_YEAR+'-12-31';return}$('end').value=current;$('start').value=current.slice(0,7)+'-01'}
 function validateRange(changed){const a=$('start'),b=$('end');if(!a.value||!b.value){alert('請選擇起始及結束日期。');defaultRange();return false}
 if(a.value>b.value){alert('起始日期不能晚於結束日期。');if(changed==='start')b.value=a.value;else a.value=b.value}
 if(a.value<shiftMonths(b.value,-24)){alert('查詢日期區間最多兩年，已自動調整。');if(changed==='start')b.value=shiftMonths(a.value,24);else a.value=shiftMonths(b.value,-24)}
@@ -214,14 +247,14 @@ function filtered(){const s=$('start').value,e=$('end').value,q=$('keyword').val
 function refresh(){const list=filtered();$('visibleCount').textContent='（'+list.length+' 筆）';
 renderAnnual();renderMonthly();const body=$('rows');body.replaceChildren();$('empty').hidden=list.length>0;
 list.forEach(r=>{const tr=document.createElement('tr');const cell=t=>{const td=document.createElement('td');td.textContent=t;tr.append(td);return td};cell(r.date);cell(r.stock);const badge=cell(''),span=document.createElement('span');span.className='pill '+(r.direction==='win'?'win':r.direction==='loss'?'loss':'');span.textContent=r.direction==='win'?'獲利':r.direction==='loss'?'虧損':'持平';badge.append(span);const value=cell((r.direction==='loss'?'−':r.direction==='win'?'+':'')+fmt(r.amount));value.className=r.direction==='win'?'positive':r.direction==='loss'?'negative':'';const tools=cell('');const edit=document.createElement('button');edit.className='tiny';edit.textContent='修改';edit.onclick=()=>editRecord(r.id);const del=document.createElement('button');del.className='tiny delete';del.textContent='刪除';del.onclick=()=>deleteRecord(r.id);tools.append(edit,del);body.append(tr)})}
-function clearForm(){editing=null;$('entryForm').reset();$('date').value=today();$('formTitle').textContent='新增交易紀錄';$('saveButton').textContent='＋ 新增紀錄';$('cancelEdit').hidden=true}
+function clearForm(){editing=null;$('entryForm').reset();$('date').value=pageToday();$('formTitle').textContent='新增交易紀錄';$('saveButton').textContent='＋ 新增紀錄';$('cancelEdit').hidden=true}
 function editRecord(id){const r=records.find(x=>x.id===id);if(!r)return;editing=id;$('stock').value=r.stock;$('date').value=r.date;$('direction').value=r.direction;$('amount').value=r.amount;$('formTitle').textContent='修改交易紀錄';$('saveButton').textContent='儲存修改';$('cancelEdit').hidden=false;scrollTo({top:0,behavior:'smooth'});$('stock').focus()}
 function deleteRecord(id){if(!confirm('確定要刪除此筆交易紀錄嗎？'))return;const before=records;records=records.filter(x=>x.id!==id);if(!save()){records=before;return}if(editing===id)clearForm();refresh()}
 $('entryForm').onsubmit=e=>{e.preventDefault();const stock=$('stock').value.trim(),date=$('date').value,direction=$('direction').value,amount=Number($('amount').value);if(!stock||!/^\d{4}-\d{2}-\d{2}$/.test(date)||!Number.isSafeInteger(amount)||amount<0){alert('請填寫股票、有效日期及非負整數金額。');return}if((direction==='flat'&&amount!==0)||(direction!=='flat'&&amount===0)){alert('持平的金額必須是 0；獲利或虧損的金額必須大於 0。');return}const before=records.slice();const row={id:editing||((globalThis.crypto&&crypto.randomUUID)?crypto.randomUUID():Date.now()+'-'+Math.random()),stock,date,direction,amount};if(editing)records=records.map(x=>x.id===editing?row:x);else records.push(row);if(!save()){records=before;return}clearForm();refresh()};
 $('cancelEdit').onclick=clearForm;['start','end'].forEach(id=>$(id).addEventListener('change',()=>{validateRange(id);refresh()}));$('keyword').addEventListener('input',refresh);$('reset').onclick=()=>{defaultRange();$('keyword').value='';refresh()};
 function download(name,content,type){const url=URL.createObjectURL(new Blob([content],{type})),a=document.createElement('a');a.href=url;a.download=name;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1000)}
-$('exportCsv').onclick=()=>{const esc=v=>'"'+String(v).replaceAll('"','""')+'"';const lines=[['日期','股票代號或名稱','損益類型','損益金額(TWD)'],...filtered().map(r=>[r.date,r.stock,r.direction==='win'?'獲利':r.direction==='loss'?'虧損':'持平',r.direction==='loss'?-r.amount:r.amount])];download('股票損益清單.csv','\uFEFF'+lines.map(line=>line.map(esc).join(',')).join('\r\n'),'text/csv;charset=utf-8')};
-$('backup').onclick=()=>download('股票損益完整備份.json',JSON.stringify(records,null,2),'application/json');
+$('exportCsv').onclick=()=>{const esc=v=>'"'+String(v).replaceAll('"','""')+'"';const lines=[['日期','股票代號或名稱','損益類型','損益金額(TWD)'],...filtered().map(r=>[r.date,r.stock,r.direction==='win'?'獲利':r.direction==='loss'?'虧損':'持平',r.direction==='loss'?-r.amount:r.amount])];download(STOCK_PAGE_YEAR+'股票損益清單.csv','\uFEFF'+lines.map(line=>line.map(esc).join(',')).join('\r\n'),'text/csv;charset=utf-8')};
+$('backup').onclick=()=>download(STOCK_PAGE_YEAR+'股票損益完整備份.json',JSON.stringify(records,null,2),'application/json');
 $('importButton').onclick=()=>$('importFile').click();$('importFile').onchange=async e=>{const file=e.target.files[0];if(!file)return;try{const data=JSON.parse(await file.text());if(!Array.isArray(data)||!data.every(r=>r&&typeof r.id==='string'&&typeof r.stock==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(r.date)&&['win','loss','flat'].includes(r.direction)&&Number.isSafeInteger(r.amount)&&r.amount>=0&&(r.direction==='flat'?r.amount===0:r.amount>0)))throw Error('備份資料格式不正確');if(!confirm('匯入將取代目前所有資料，建議先備份。確定繼續？'))return;const before=records;records=data;if(!save()){records=before;return}clearForm();refresh();alert('匯入完成')}catch(err){alert('匯入失敗：'+err.message)}finally{e.target.value=''}};
 $('reloadPage').addEventListener('click',()=>{window.location.reload()});
 
@@ -263,17 +296,14 @@ refresh=function(){nativeRefresh();syncDateDisplays()};
 defaultRange();refresh();syncDateDisplays();
 
 /* 投資配置：獨立於交易損益的本機資料 */
-const PORTFOLIO_KEY='stock-tracker-portfolio-v1', PORTFOLIO_GOAL_KEY='stock-tracker-portfolio-global-goal-v1';
+const PORTFOLIO_KEY='stock-tracker-portfolio-v1'+STOCK_KEY_SUFFIX, PORTFOLIO_GOAL_KEY='stock-tracker-portfolio-global-goal-v1'+STOCK_KEY_SUFFIX;
 let portfolioGoal=0;try{const v=JSON.parse(localStorage.getItem(PORTFOLIO_GOAL_KEY)||'0');if(Number.isSafeInteger(v)&&v>=0)portfolioGoal=v}catch{}
 let portfolio=[], portfolioEditing=null;
 try{const v=JSON.parse(localStorage.getItem(PORTFOLIO_KEY)||'[]');if(Array.isArray(v))portfolio=v}catch{alert('投資配置資料讀取失敗，請檢查備份。')}
 function showTab(which){
- const isPortfolio=which==='portfolio';
- $('tradesPage').hidden=isPortfolio;$('portfolioPage').hidden=!isPortfolio;
- $('tabTrades').classList.toggle('active',!isPortfolio);$('tabPortfolio').classList.toggle('active',isPortfolio);
- $('tabTrades').setAttribute('aria-selected',String(!isPortfolio));$('tabPortfolio').setAttribute('aria-selected',String(isPortfolio));
+ [['trades','tradesPage','tabTrades'],['portfolio','portfolioPage','tabPortfolio'],['notes','notesPage','tabNotes']].forEach(([k,page,tab])=>{const on=k===which;$(page).hidden=!on;$(tab).classList.toggle('active',on);$(tab).setAttribute('aria-selected',String(on))});
 }
-$('tabTrades').onclick=()=>showTab('trades');
+$('tabNotes').onclick=()=>showTab('notes');
 $('tabPortfolio').onclick=()=>showTab('portfolio');
 function portfolioSaveData(){
  try{localStorage.setItem(PORTFOLIO_KEY,JSON.stringify(portfolio));return true}
@@ -318,7 +348,7 @@ $('portfolioForm').onsubmit=e=>{
 $('portfolioCancel').onclick=portfolioReset;
 $('portfolioGlobalTarget').value=portfolioGoal||'';
 $('portfolioTargetSave').onclick=()=>{const raw=$('portfolioGlobalTarget').value.trim(),v=Number(raw);if(!raw||!Number.isSafeInteger(v)||v<0){alert('請輸入有效的非負整數目標金額。');return}try{localStorage.setItem(PORTFOLIO_GOAL_KEY,JSON.stringify(v));portfolioGoal=v;portfolioRender();alert('整體目標金額已儲存')}catch{alert('目標金額儲存失敗')}};
-$('portfolioBackup').onclick=()=>download('股票投資配置備份.json',JSON.stringify({version:2,goal:portfolioGoal,stocks:portfolio.map(p=>({id:p.id,stock:p.stock,invested:p.invested}))},null,2),'application/json');
+$('portfolioBackup').onclick=()=>download(STOCK_PAGE_YEAR+'股票投資配置備份.json',JSON.stringify({version:2,goal:portfolioGoal,stocks:portfolio.map(p=>({id:p.id,stock:p.stock,invested:p.invested}))},null,2),'application/json');
 $('portfolioImport').onclick=()=>$('portfolioFile').click();
 $('portfolioFile').onchange=async e=>{
  const f=e.target.files[0];if(!f)return;
@@ -338,5 +368,33 @@ $('portfolioFile').onchange=async e=>{
 };
 portfolioRender();
 
+/* 年度投資心得筆記：每年度最多 5000 字（以字元計） */
+(function(){
+ const NOTES_KEY='stock-tracker-yearly-notes-v1'+STOCK_KEY_SUFFIX,MAX=5000,chars=s=>Array.from(s).length,cut=s=>Array.from(s).slice(0,MAX).join('');
+ let notes={};try{const v=JSON.parse(localStorage.getItem(NOTES_KEY)||'{}');if(v&&typeof v==='object'&&!Array.isArray(v))notes=v}catch{}
+ const ysel=$('notesYear'),ta=$('notesText'),cnt=$('notesCount'),st=$('notesStatus');
+ const nowY=new Date().getFullYear(),baseY=STOCK_PAGE_YEAR?+STOCK_PAGE_YEAR:nowY;
+ let year=String(baseY),dirty=false,composing=false;
+ function fillYears(){const ys=new Set(Object.keys(notes).map(Number));for(let y=baseY-5;y<=baseY+1;y++)ys.add(y);ys.add(+year);ysel.innerHTML='';[...ys].filter(y=>y>=2000&&y<=2100).sort((a,b)=>b-a).forEach(y=>{const o=document.createElement('option');o.value=y;o.textContent=y+' 年'+(notes[y]?' ✎':'');ysel.append(o)});ysel.value=year}
+ function count(){const n=chars(ta.value);cnt.textContent=n.toLocaleString('en-US')+' / 5,000 字';cnt.classList.toggle('full',n>=MAX)}
+ function status(t){st.textContent=t}
+ function load(){ta.value=(notes[year]&&notes[year].text)||'';dirty=false;count();const u=notes[year]&&notes[year].updated;status(u?'上次儲存：'+new Date(u).toLocaleString('zh-TW',{hour12:false}):'尚未撰寫')}
+ function persist(){try{localStorage.setItem(NOTES_KEY,JSON.stringify(notes));return true}catch{alert('筆記儲存失敗：瀏覽器可能禁用了本機儲存或空間不足。');return false}}
+ function save(){const text=cut(ta.value);ta.value=text;const prev=notes[year];if(text.trim())notes[year]={text,updated:Date.now()};else delete notes[year];if(!persist()){if(prev)notes[year]=prev;else delete notes[year];return false}dirty=false;fillYears();renderList();load();status(text.trim()?'已儲存 ✓ '+new Date().toLocaleTimeString('zh-TW',{hour12:false}):'本年度筆記已清空');return true}
+ function renderList(){const box=$('notesList');box.replaceChildren();const ys=Object.keys(notes).sort((a,b)=>b-a);$('notesEmpty').hidden=ys.length>0;ys.forEach(y=>{const b=document.createElement('button');b.type='button';b.className='notes-item'+(y===year?' active':'');const h=document.createElement('b');h.textContent=y+' 年';const m=document.createElement('span');m.textContent=chars(notes[y].text).toLocaleString('en-US')+' 字';const pv=document.createElement('p');pv.textContent=Array.from(notes[y].text).slice(0,80).join('')+(chars(notes[y].text)>80?'…':'');b.append(h,m,pv);b.onclick=()=>switchYear(y);box.append(b)})}
+ function switchYear(y){if(y===year)return;if(dirty&&!confirm(year+' 年的筆記尚未儲存，確定要切換年度並放棄修改嗎？')){ysel.value=year;return}year=String(y);fillYears();load();renderList()}
+ ta.addEventListener('compositionstart',()=>composing=true);
+ ta.addEventListener('compositionend',()=>{composing=false;ta.dispatchEvent(new Event('input'))});
+ ta.addEventListener('input',()=>{if(!composing&&chars(ta.value)>MAX){const pos=ta.selectionStart;ta.value=cut(ta.value);ta.selectionStart=ta.selectionEnd=Math.min(pos,ta.value.length);status('已達 5,000 字上限，超出部分未輸入')}else if(!composing){status('尚未儲存的修改')}dirty=true;count()});
+ ta.addEventListener('keydown',e=>{if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='s'){e.preventDefault();save()}});
+ ysel.addEventListener('change',()=>switchYear(ysel.value));
+ $('notesSave').onclick=save;
+ $('notesClear').onclick=()=>{if(!ta.value.trim()&&!notes[year])return;if(!confirm('確定要清除 '+year+' 年的投資心得筆記嗎？此動作無法復原。'))return;ta.value='';save()};
+ $('notesExport').onclick=()=>{const ys=Object.keys(notes).sort();if(!ys.length){alert('目前沒有可匯出的筆記。');return}if(dirty&&!confirm('目前年度有尚未儲存的修改，匯出內容將不包含這些修改。要繼續嗎？'))return;download((STOCK_PAGE_YEAR||'')+'年度投資心得筆記.txt','\uFEFF'+ys.map(y=>'【'+y+' 年投資心得】\r\n'+notes[y].text.replace(/\r?\n/g,'\r\n')).join('\r\n\r\n'),'text/plain;charset=utf-8')};
+ addEventListener('beforeunload',e=>{if(dirty){e.preventDefault();e.returnValue=''}});
+ fillYears();load();renderList();
+})();
+/* 年度頁標示與切換連結 */
+(function(){document.querySelectorAll('[data-year-link]').forEach(a=>{if(a.dataset.yearLink===STOCK_PAGE_YEAR)a.setAttribute('aria-current','page')});if(STOCK_PAGE_YEAR){const h=document.querySelector('header h1');if(h){const y=document.createElement('span');y.className='page-year';y.textContent=STOCK_PAGE_YEAR;h.append(' ',y)}document.title=STOCK_PAGE_YEAR+' '+document.title}})();
 })();
 </script><footer class="star-footer"><b>✦</b>SMALL STEPS. SHINING STORIES.<br><span style="display:block;margin-top:12px;font-size:11px;letter-spacing:1px">派大星的投資手帳 · 一筆一筆，記下自己的節奏</span></footer><script>document.getElementById("starMotion").addEventListener("click",function(){const paused=document.body.classList.toggle("star-motion-off");this.setAttribute("aria-pressed",String(paused));this.textContent=paused?"開啟漂浮動畫 ▶":"暫停漂浮動畫 ⏸";});</script></body></html>
