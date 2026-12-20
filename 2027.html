@@ -303,6 +303,7 @@ try{const v=JSON.parse(localStorage.getItem(PORTFOLIO_KEY)||'[]');if(Array.isArr
 function showTab(which){
  [['trades','tradesPage','tabTrades'],['portfolio','portfolioPage','tabPortfolio'],['notes','notesPage','tabNotes']].forEach(([k,page,tab])=>{const on=k===which;$(page).hidden=!on;$(tab).classList.toggle('active',on);$(tab).setAttribute('aria-selected',String(on))});
 }
+$('tabTrades').onclick=()=>showTab('trades');
 $('tabNotes').onclick=()=>showTab('notes');
 $('tabPortfolio').onclick=()=>showTab('portfolio');
 function portfolioSaveData(){
